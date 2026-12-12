@@ -190,7 +190,7 @@ Rector is a powerful tool for refactoring and improving your codebase. This comm
 - "typeDeclarations" - Adds type declarations to your codebase.
 - "privatization" - Privatizes class properties and methods where possible.
 - "earlyReturn" - Enforces early return statements in your codebase.
-- "strictBooleans" - Enforces strict boolean checks in your codebase.
+- "codingStyle" - Enforces a consistent coding style in your codebase.
 
 ```bash
 php artisan essentials:rector {--force} {--backup}
